@@ -111,7 +111,7 @@
             <span class="hero__stat-label">Upstream PRs Merged</span>
           </div>
           <div class="hero__stat">
-            <span class="hero__stat-number" data-count="15">0</span>+
+            <span class="hero__stat-number" data-count="17">0</span>+
             <span class="hero__stat-label">Projects Shipped</span>
           </div>
           <div class="hero__stat">
@@ -370,7 +370,7 @@
       <!-- Category filters -->
       <div class="projects__filters reveal" id="projectFilters">
         <button class="filter-chip filter-chip--active" data-filter="all">
-          All <span class="filter-chip__count">15</span>
+          All <span class="filter-chip__count">17</span>
         </button>
         <button class="filter-chip" data-filter="opensource">
           <i class="ph ph-git-pull-request"></i> Open Source <span class="filter-chip__count">1</span>
@@ -382,7 +382,7 @@
           <i class="ph ph-cube"></i> Web3 &amp; Hackathons <span class="filter-chip__count">6</span>
         </button>
         <button class="filter-chip" data-filter="tools">
-          <i class="ph ph-wrench"></i> Tools &amp; Apps <span class="filter-chip__count">4</span>
+          <i class="ph ph-wrench"></i> Tools &amp; Apps <span class="filter-chip__count">6</span>
         </button>
       </div>
 
@@ -855,6 +855,88 @@
             <span>TypeScript</span>
             <span>thirdweb</span>
             <span>On-Chain Storage</span>
+          </div>
+        </article>
+
+        <!-- BrainPal (repo: brainrot) -->
+        <article class="project-card reveal" data-category="tools">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon">
+              <i class="ph ph-brain"></i>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://github.com/SundownRises/brainrot" target="_blank" rel="noopener noreferrer"
+                class="project-card__action" aria-label="BrainPal on GitHub">
+                <i class="ph ph-github-logo"></i>
+              </a>
+            </div>
+          </div>
+          <span class="project-card__badge">
+            <i class="ph ph-wifi-slash"></i> Android &middot; Offline by Construction
+          </span>
+          <h3 class="project-card__title">BrainPal</h3>
+          <p class="project-card__description">
+            An offline-first Android app that counts short-form videos — Instagram Reels, YouTube Shorts,
+            Facebook Reels, Snapchat Spotlight — and renders the day's consumption as a procedurally animated
+            brain that wears out against your own daily limit, blocking the feed once you hit it.
+          </p>
+          <ul class="project-card__highlights">
+            <li>No network capability by design: the <code>INTERNET</code> permission is absent, and a Gradle
+              task parses the merged manifest and fails the build if any dependency adds an unapproved
+              permission.</li>
+            <li>Counting runs through an accessibility service measured against real usage on a device —
+              Instagram accuracy went from 53% to 92–100% after tracing a hidden rate limit and a
+              duplicate-detection bug.</li>
+          </ul>
+          <div class="project-card__tech">
+            <span>Kotlin</span>
+            <span>Jetpack Compose</span>
+            <span>Room</span>
+            <span>Hilt</span>
+            <span>Accessibility API</span>
+          </div>
+        </article>
+
+        <!-- Pen to Text -->
+        <article class="project-card reveal" data-category="tools">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon">
+              <i class="ph ph-pen-nib"></i>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://github.com/SundownRises/PenToText" target="_blank" rel="noopener noreferrer"
+                class="project-card__action" aria-label="Pen to Text on GitHub">
+                <i class="ph ph-github-logo"></i>
+              </a>
+              <a href="https://github.com/SundownRises/PenToText/releases/latest" target="_blank"
+                rel="noopener noreferrer" class="project-card__action" aria-label="Download the Pen to Text APK">
+                <i class="ph ph-download-simple"></i>
+              </a>
+            </div>
+          </div>
+          <span class="project-card__badge project-card__badge--ship">
+            <i class="ph ph-package"></i> Released &middot; v1.0 APK
+          </span>
+          <h3 class="project-card__title">Pen to Text</h3>
+          <p class="project-card__description">
+            An Android tablet app that turns stylus handwriting into editable Excalidraw text in place — same
+            position, same size, in Excalidraw's hand-drawn Excalifont. Recognition runs entirely on the device.
+          </p>
+          <ul class="project-card__highlights">
+            <li>Ships a full offline Excalidraw, built from <code>@excalidraw/excalidraw</code> with React and
+              Vite, inside a WebView bridged to Kotlin so recognised strokes are swapped for text elements on
+              the canvas.</li>
+            <li>Google ML Kit Digital Ink recognition with "Did you mean…?" alternatives and Undo, plus a
+              floating, palm-rejecting pad for writing into any other app.</li>
+          </ul>
+          <div class="project-card__tech">
+            <span>Kotlin</span>
+            <span>Jetpack Compose</span>
+            <span>ML Kit</span>
+            <span>Excalidraw</span>
+            <span>React</span>
           </div>
         </article>
 
